@@ -13,8 +13,10 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
+    headers:
+      Host: 13.140.56.100
 - name: 🇮🇳 印度 (India) 02 - xiaohe
-  server: 178.212.35.198
+  server: in.smrtai.top
   port: 443
   udp: true
   type: vless
@@ -24,22 +26,17 @@ proxies:
     public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
     short-id: 6bdc8320
   servername: www.cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇮🇳 印度 (India) 03 - xiaohe
-  server: 13.140.74.242
+  server: 185.67.126.88
   port: 443
   udp: true
   type: vless
-  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   tls: true
-  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
+  servername: kuruish.org
   skip-cert-verify: false
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /0175469f14317d82
-    headers:
-      Host: xray-dmr3b3hy-calm-maple-7.cloady.io
 proxy-groups:
 - name: PROXIES
   type: select
