@@ -5,12 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 泰国 (Thailand) 01 - xiaohe
-  server: th-xi.giize.com
+  server: 45.144.164.241
   port: 1081
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: 7y5p39w3q87ndmj8
+  password: ilo6o4xrzbcphakg
 proxy-groups:
 - name: PROXIES
   type: select

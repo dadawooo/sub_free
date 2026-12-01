@@ -6,10 +6,10 @@
     {
       "type": "shadowsocks",
       "tag": "🇹🇭 泰国 (Thailand) 01 - xiaohe",
-      "server": "th-xi.giize.com",
+      "server": "45.144.164.241",
       "server_port": 1081,
       "method": "chacha20-ietf-poly1305",
-      "password": "7y5p39w3q87ndmj8"
+      "password": "ilo6o4xrzbcphakg"
     },
     {
       "type": "selector",

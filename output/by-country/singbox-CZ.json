@@ -6,13 +6,17 @@
     {
       "type": "vless",
       "tag": "🇨🇿 捷克 (Czech) 01 - xiaohe",
-      "server": "153.76.190.31",
+      "server": "144.31.174.2",
       "server_port": 2083,
-      "uuid": "351a6c8f-82cd-4f0e-a91b-d94a03878d3e",
+      "uuid": "e0416caa-dc0b-4a92-adc2-7bf8ad2e6ee9",
       "tls": {
         "enabled": true,
-        "server_name": "speedtestmark.com",
-        "insecure": false
+        "server_name": "onecloudstream.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
       },
       "transport": {
         "type": "ws",

@@ -13,6 +13,7 @@ proxies:
   tls: true
   servername: kuruish.org
   skip-cert-verify: false
+  client-fingerprint: chrome
 - name: 🇦🇺 澳大利亚 (Australia) 02 - xiaohe
   server: 15.135.59.216
   port: 443

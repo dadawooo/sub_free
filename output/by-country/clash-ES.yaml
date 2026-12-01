@@ -5,27 +5,22 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - xiaohe
-  server: 5.188.181.201
-  port: 9031
+  server: 213.182.201.136
+  port: 3090
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: BwcAUZk8hUFAkDGN
+  type: vless
+  uuid: 97a70fd1-6a78-4671-a0e2-736f7f82e6bf
+  network: grpc
+  grpc-opts:
+    grpc-service-name: vless
 - name: 🇪🇸 西班牙 (Spain) 02 - xiaohe
-  server: 5.188.181.201
-  port: 9014
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: KnJGad3FqTvjqbaX
-- name: 🇪🇸 西班牙 (Spain) 03 - xiaohe
   server: 108.181.121.170
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: qItG8SueYQcP
-- name: 🇪🇸 西班牙 (Spain) 04 - xiaohe
+- name: 🇪🇸 西班牙 (Spain) 03 - xiaohe
   server: 212.227.235.66
   port: 2053
   udp: true
@@ -37,6 +32,21 @@ proxies:
     short-id: 385366c80310403d
   servername: www.apple.com
   client-fingerprint: firefox
+- name: 🇪🇸 西班牙 (Spain) 04 - xiaohe
+  server: 194.87.45.35
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7937f0f7-a291-4947-82fc-8b2a8e279667
+  tls: true
+  reality-opts:
+    public-key: ud8BcJMtSIoB7zwrLP_hF2eXyNI5i3rSqt8aX58nPxY
+    short-id: 4861a62f39181e33
+  servername: 4ad17eg.es17.h1clayd.shop
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 7232d6f110bc
 proxy-groups:
 - name: PROXIES
   type: select
