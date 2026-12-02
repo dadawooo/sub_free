@@ -5,22 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - xiaohe
-  server: 213.182.201.136
-  port: 3090
-  udp: true
-  type: vless
-  uuid: 97a70fd1-6a78-4671-a0e2-736f7f82e6bf
-  network: grpc
-  grpc-opts:
-    grpc-service-name: vless
-- name: 🇪🇸 西班牙 (Spain) 02 - xiaohe
-  server: 108.181.121.170
+  server: 108.181.121.178
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
-- name: 🇪🇸 西班牙 (Spain) 03 - xiaohe
+  password: WSyL4XTwNsdv
+- name: 🇪🇸 西班牙 (Spain) 02 - xiaohe
   server: 212.227.235.66
   port: 2053
   udp: true
@@ -31,9 +22,9 @@ proxies:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
     short-id: 385366c80310403d
   servername: www.apple.com
-  client-fingerprint: firefox
-- name: 🇪🇸 西班牙 (Spain) 04 - xiaohe
-  server: 194.87.45.35
+  client-fingerprint: safari
+- name: 🇪🇸 西班牙 (Spain) 03 - xiaohe
+  server: 194.87.45.247
   port: 443
   udp: true
   type: vless
@@ -43,10 +34,29 @@ proxies:
     public-key: ud8BcJMtSIoB7zwrLP_hF2eXyNI5i3rSqt8aX58nPxY
     short-id: 4861a62f39181e33
   servername: 4ad17eg.es17.h1clayd.shop
-  client-fingerprint: firefox
+  client-fingerprint: safari
   network: grpc
   grpc-opts:
     grpc-service-name: 7232d6f110bc
+- name: 🇪🇸 西班牙 (Spain) 04 - xiaohe
+  server: 108.181.121.170
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+- name: 🇪🇸 西班牙 (Spain) 05 - xiaohe
+  server: 194.87.45.118
+  port: 443
+  udp: true
+  type: vless
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  tls: true
+  reality-opts:
+    public-key: tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04
+    short-id: 3989d4c92a195470
+  servername: 3146e2t.es15.h1clayd.shop
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -56,6 +66,7 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 02 - xiaohe
   - 🇪🇸 西班牙 (Spain) 03 - xiaohe
   - 🇪🇸 西班牙 (Spain) 04 - xiaohe
+  - 🇪🇸 西班牙 (Spain) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -65,5 +76,6 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 02 - xiaohe
   - 🇪🇸 西班牙 (Spain) 03 - xiaohe
   - 🇪🇸 西班牙 (Spain) 04 - xiaohe
+  - 🇪🇸 西班牙 (Spain) 05 - xiaohe
 rules:
 - MATCH,PROXIES
