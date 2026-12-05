@@ -6,21 +6,7 @@
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 01 - xiaohe",
-      "server": "45.144.234.157",
-      "server_port": 14430,
-      "uuid": "59b0d30e-9b29-4fda-a35c-b2901ec32db7",
-      "transport": {
-        "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "45.144.234.157"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 02 - xiaohe",
-      "server": "fi3.nucu4ka.space",
+      "server": "144.31.119.115",
       "server_port": 4443,
       "uuid": "a7c34591-cc3c-49fb-a270-6f4ef8e12de3",
       "flow": "xtls-rprx-vision",
@@ -40,22 +26,36 @@
     },
     {
       "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 02 - xiaohe",
+      "server": "45.144.234.157",
+      "server_port": 14430,
+      "uuid": "59b0d30e-9b29-4fda-a35c-b2901ec32db7",
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "45.144.234.157"
+        }
+      }
+    },
+    {
+      "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 03 - xiaohe",
-      "server": "204.168.184.38",
-      "server_port": 8443,
-      "uuid": "c414a4dd-8d6f-48e3-a5b9-e5be24d28117",
+      "server": "45.15.186.177",
+      "server_port": 23545,
+      "uuid": "fafb42e6-7d81-40aa-bf4d-e849f4136a5b",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "sberbank.ru",
+        "server_name": "fi-1.udpstream.shop",
         "utls": {
           "enabled": true,
-          "fingerprint": ""
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "4JIaQ77h0-DJ-EmVJe_9bIxPBsxp7Drr4cJPC5ICN1U",
-          "short_id": "af6bd9c40ec3b19b"
+          "public_key": "IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0",
+          "short_id": "4c9499e6fc251e0c"
         }
       }
     },
