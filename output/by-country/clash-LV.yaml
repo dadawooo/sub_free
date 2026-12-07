@@ -5,21 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇻 拉脱维亚 (Latvia) 01 - xiaohe
-  server: lv1front.alexdevtool.com
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 868f8edb-1dad-4ce5-bb3a-57eee507650b
-  tls: true
-  reality-opts:
-    public-key: KVxmRyMeJumhNsTDyn6mcdP-hrqqiGIag137qMeotX8
-    short-id: a7c29e15f40b8d63
-  servername: lv1front.alexdevtool.com
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-- name: 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
   server: 195.123.213.28
   port: 443
   udp: true
@@ -38,13 +23,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇱🇻 拉脱维亚 (Latvia) 01 - xiaohe
-  - 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇱🇻 拉脱维亚 (Latvia) 01 - xiaohe
-  - 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
 rules:
 - MATCH,PROXIES
