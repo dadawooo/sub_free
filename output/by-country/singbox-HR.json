@@ -36,6 +36,9 @@
         "enabled": true,
         "server_name": "pages-q2dd.sagereef.org",
         "insecure": false,
+        "alpn": [
+          "h2"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
