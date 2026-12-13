@@ -5,32 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
-  server: 222.167.237.236
-  port: 443
+  server: 103.88.243.142
+  port: 11592
   udp: true
-  type: vless
-  uuid: ec1df061-d747-4624-9bc6-439ddc5fa945
-  tls: true
-  servername: tansy-crest.cdn.cachefleet.com
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 3fa1cdac1830d911
+  type: hysteria2
+  password: 41edb44c8e
+  sni: srv-17e124.21freedom.net
+  skip-cert-verify: true
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  server: 185.178.208.167
+  server: 168.113.140.19
   port: 443
   udp: true
   type: vless
-  uuid: 22d00afb-5cfd-0001-b0f1-f5905bd9b6af
+  uuid: c12e8e70-410d-4fb5-9409-b0068b8999f4
   tls: true
-  servername: bioton-trade.ru
+  servername: cdn.juk.su
   skip-cert-verify: false
   client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: fade.api.14887277.xyz
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
 proxy-groups:
 - name: PROXIES
   type: select
