@@ -1,0 +1,31 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇧🇬 保加利亚 (Bulgaria) 01 - xiaohe
+  server: network.ezhiknet.work
+  port: 80
+  udp: true
+  type: vless
+  uuid: 2b13caf5-073d-4e98-8026-0c613ad6324e
+  flow: xtls-rprx-vision
+  tls: true
+  servername: de.drom-buy.help
+  skip-cert-verify: false
+  client-fingerprint: edge
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇧🇬 保加利亚 (Bulgaria) 01 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇧🇬 保加利亚 (Bulgaria) 01 - xiaohe
+rules:
+- MATCH,PROXIES
