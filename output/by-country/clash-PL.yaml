@@ -5,35 +5,8 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - xiaohe
-  server: 217.30.10.44
-  port: 9071
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: mENfxTFQpRKKh4As
-- name: 🇵🇱 波兰 (Poland) 02 - xiaohe
-  server: 31.77.75.78.sslip.io
-  port: 8388
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-256-gcm
-  password: Twv+IASvMUJl7Or3sWhn1ztVXPrNyUp7UOW9YG0kTDo=:6KgFDITwnwyJPqXFRhQO7viuOREWwtYb6WEI1d8dKr8=
-- name: 🇵🇱 波兰 (Poland) 03 - xiaohe
-  server: 177.3.252.249
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 8b70fa9b-1009-47d6-88ad-2d08577355f9
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SL9omNDVpeF6vWnbTPI5mN6ATl1L1eiMIKYx9XF7IVI
-    short-id: a1ab5a56bccba12e
-  servername: hub.zadonat.net
-  client-fingerprint: safari
-- name: 🇵🇱 波兰 (Poland) 04 - xiaohe
-  server: 178.95.224.6
-  port: 11371
+  server: 178.95.224.8
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -42,8 +15,47 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇵🇱 波兰 (Poland) 02 - xiaohe
+  server: 31.59.159.32
+  port: 443
+  udp: true
+  type: vless
+  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 03 - xiaohe
+  server: 31.59.159.30
+  port: 443
+  udp: true
+  type: vless
+  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 04 - xiaohe
+  server: 31.59.159.28
+  port: 443
+  udp: true
+  type: vless
+  uuid: a341fa62-790d-47d5-919d-33d7c183b9a1
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: firefox
 - name: 🇵🇱 波兰 (Poland) 05 - xiaohe
-  server: 31.59.159.31
+  server: 31.59.159.23
   port: 443
   udp: true
   type: vless
@@ -56,91 +68,77 @@ proxies:
   servername: plk.milas.click
   client-fingerprint: firefox
 - name: 🇵🇱 波兰 (Poland) 06 - xiaohe
-  server: 31.59.159.22
+  server: 31.59.159.25
   port: 443
   udp: true
   type: vless
-  uuid: 232b03ee-d460-44be-95c9-75cae57d527b
+  uuid: 99da6992-4484-415b-b46f-6fd93b802bb6
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
     public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
     short-id: 4fa44664f6a566d3
   servername: plk.milas.click
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇵🇱 波兰 (Poland) 07 - xiaohe
-  server: 83.168.122.242
-  port: 443
+  server: 178.95.224.6
+  port: 11371
   udp: true
-  type: vless
-  uuid: 3328f319-dc53-4d89-99b7-fa3168382aad
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: pine-cabinet-l26.river-fishing.org
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: firefox
 - name: 🇵🇱 波兰 (Poland) 08 - xiaohe
-  server: 2.27.255.205
-  port: 9443
+  server: 178.95.224.7
+  port: 52014
   udp: true
   type: vless
-  uuid: f3e57f3e-5d15-4b81-92ce-6caa011e28d8
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   tls: true
-  servername: stonearchive.makhkets.ru
-  skip-cert-verify: false
-  client-fingerprint: firefox
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: ''
 - name: 🇵🇱 波兰 (Poland) 09 - xiaohe
-  server: plk.milas.click
+  server: 144.31.171.1
   port: 443
   udp: true
   type: vless
-  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  tls: true
+  servername: pl2.omgcloud.ru
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇵🇱 波兰 (Poland) 10 - xiaohe
+  server: 31.59.159.25
+  port: 443
+  udp: true
+  type: vless
+  uuid: c8d047d7-5818-4495-b1cb-99bf9e58cf68
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
     public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
     short-id: 4fa44664f6a566d3
   servername: plk.milas.click
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 10 - xiaohe
-  server: 45.198.0.190
-  port: 2224
-  udp: true
-  type: vless
-  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: YoM_AINm6WInMozWPkYI4wDq0gl1JD352WNnRQ39kx0
-    short-id: cd
-  servername: www.nvidia.com
-  client-fingerprint: firefox
+  client-fingerprint: random
 - name: 🇵🇱 波兰 (Poland) 11 - xiaohe
-  server: 45.198.0.190
-  port: 8443
+  server: 188.130.139.13
+  port: 8506
   udp: true
   type: vless
-  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
+  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
   flow: xtls-rprx-vision
   tls: true
-  reality-opts:
-    public-key: Vx1LTie9IvEvJbf6hdaAraSMQlMl44RxfMuq1i4wQSs
-    short-id: cd
-  servername: www.nvidia.com
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 12 - xiaohe
-  server: 82.24.145.177
-  port: 443
-  udp: true
-  type: vless
-  uuid: eddc266f-3554-4a2a-b349-7d0d4e977e2f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA
-    short-id: ade1cf236f098397
-  servername: 6a64d6t.pl1.hopnode.icu
+  servername: figuno.karzino-connected.com
+  skip-cert-verify: false
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
@@ -158,7 +156,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 09 - xiaohe
   - 🇵🇱 波兰 (Poland) 10 - xiaohe
   - 🇵🇱 波兰 (Poland) 11 - xiaohe
-  - 🇵🇱 波兰 (Poland) 12 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -175,6 +172,5 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 09 - xiaohe
   - 🇵🇱 波兰 (Poland) 10 - xiaohe
   - 🇵🇱 波兰 (Poland) 11 - xiaohe
-  - 🇵🇱 波兰 (Poland) 12 - xiaohe
 rules:
 - MATCH,PROXIES
