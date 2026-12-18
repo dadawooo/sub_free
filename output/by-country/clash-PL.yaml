@@ -25,21 +25,19 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇵🇱 波兰 (Poland) 03 - xiaohe
-  server: 144.31.171.20
-  port: 443
-  udp: true
-  type: vless
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
-  tls: true
-  servername: pl2.omgcloud.ru
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: 🇵🇱 波兰 (Poland) 04 - xiaohe
   server: 178.95.224.6
   port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇵🇱 波兰 (Poland) 04 - xiaohe
+  server: 178.95.224.8
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
