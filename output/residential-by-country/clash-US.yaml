@@ -4,32 +4,32 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🌐 其他地区 (Other) 01 - xiaohe
-  server: nl2-cf.manicoder.ir
-  port: 443
+- name: 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  server: 172.66.44.211
+  port: 2083
   udp: true
   type: vless
-  uuid: 26e32143-1d5a-411f-900a-4609300c4f1f
+  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
   tls: true
-  servername: nl2-cf.manicoder.ir
+  servername: wk1.f1w.de5.net
   skip-cert-verify: false
   client-fingerprint: chrome
-  network: httpupgrade
-  httpupgrade-opts:
-    path: /qqBV1VN6xIWqXkG0XXU4h
+  network: ws
+  ws-opts:
+    path: /
     headers:
-      Host: nl2-cf.manicoder.ir
+      Host: wk1.f1w.de5.net
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🌐 其他地区 (Other) 01 - xiaohe
+  - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🌐 其他地区 (Other) 01 - xiaohe
+  - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
