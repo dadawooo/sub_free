@@ -35,18 +35,15 @@ proxies:
   sni: glad-mallard.otter826.click
   skip-cert-verify: true
 - name: 🇦🇺 澳大利亚 (Australia) 05 - xiaohe
-  server: 158.173.18.208
-  port: 1270
+  server: 87.121.33.206
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
+  type: trojan
+  password: UX82473651
+  sni: inviting-serval.otter826.click
   skip-cert-verify: false
 - name: 🇦🇺 澳大利亚 (Australia) 06 - xiaohe
-  server: 158.173.18.8
+  server: 158.173.18.208
   port: 1270
   udp: true
   type: vmess
