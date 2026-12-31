@@ -5,42 +5,25 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇷 巴西 (Brazil) 01 - xiaohe
-  server: 151.244.213.45
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西 (Brazil) 02 - xiaohe
-  server: 151.244.213.36
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西 (Brazil) 03 - xiaohe
-  server: 151.244.213.27
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西 (Brazil) 04 - xiaohe
-  server: 151.244.213.54
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西 (Brazil) 05 - xiaohe
   server: 103.14.27.239
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西 (Brazil) 06 - xiaohe
-  server: 151.244.213.24
+- name: 🇧🇷 巴西 (Brazil) 02 - xiaohe
+  server: 151.244.213.62
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇷 巴西 (Brazil) 03 - xiaohe
+  server: 151.244.213.15
   port: 11371
   udp: true
   type: vmess
@@ -50,8 +33,41 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇧🇷 巴西 (Brazil) 04 - xiaohe
+  server: 151.244.213.44
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇷 巴西 (Brazil) 05 - xiaohe
+  server: 151.244.213.53
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇷 巴西 (Brazil) 06 - xiaohe
+  server: 151.244.213.35
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇧🇷 巴西 (Brazil) 07 - xiaohe
-  server: 151.244.213.17
+  server: 151.244.213.26
   port: 1270
   udp: true
   type: vmess
@@ -62,8 +78,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇷 巴西 (Brazil) 08 - xiaohe
-  server: 151.244.213.42
-  port: 11371
+  server: 151.244.213.17
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -73,7 +89,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇷 巴西 (Brazil) 09 - xiaohe
-  server: 103.14.27.207
+  server: 151.244.213.8
   port: 1270
   udp: true
   type: vmess
@@ -84,8 +100,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇷 巴西 (Brazil) 10 - xiaohe
-  server: 151.245.115.8
-  port: 1270
+  server: 151.244.213.42
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -95,7 +111,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇷 巴西 (Brazil) 11 - xiaohe
-  server: 151.244.213.15
+  server: 151.244.213.6
   port: 11371
   udp: true
   type: vmess
@@ -117,30 +133,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇷 巴西 (Brazil) 13 - xiaohe
-  server: 151.244.213.62
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇷 巴西 (Brazil) 14 - xiaohe
-  server: 151.244.213.60
+  server: 151.244.213.33
   port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇷 巴西 (Brazil) 15 - xiaohe
-  server: 151.244.213.44
-  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -167,8 +161,6 @@ proxy-groups:
   - 🇧🇷 巴西 (Brazil) 11 - xiaohe
   - 🇧🇷 巴西 (Brazil) 12 - xiaohe
   - 🇧🇷 巴西 (Brazil) 13 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 14 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 15 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -187,7 +179,5 @@ proxy-groups:
   - 🇧🇷 巴西 (Brazil) 11 - xiaohe
   - 🇧🇷 巴西 (Brazil) 12 - xiaohe
   - 🇧🇷 巴西 (Brazil) 13 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 14 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 15 - xiaohe
 rules:
 - MATCH,PROXIES
