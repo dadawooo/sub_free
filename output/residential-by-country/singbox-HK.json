@@ -4,16 +4,17 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 01 - xiaohe",
-      "server": "84.235.244.108",
-      "server_port": 22573,
-      "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
+      "type": "vmess",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe",
+      "server": "103.225.22.54",
+      "server_port": 56780,
+      "uuid": "17e42a50-debe-461d-91ea-0fca3b99fb9f",
+      "security": "auto",
       "transport": {
         "type": "ws",
-        "path": "/",
+        "path": "/17e42a50-debe-461d-91ea-0fca3b99fb9f-vm",
         "headers": {
-          "Host": "uae.unixzone.us"
+          "Host": "www.bing.com"
         }
       }
     },
@@ -22,14 +23,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇪 阿联酋 (UAE) 01 - xiaohe"
+        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇪 阿联酋 (UAE) 01 - xiaohe"
+        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
